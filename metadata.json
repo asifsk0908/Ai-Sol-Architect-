@@ -1,0 +1,6 @@
+{
+  "name": "AI Solution Architect",
+  "description": "Intelligent Enterprise Architecture Recommendation System powered by Gemini AI. Analyzes software project requirements to recommend architecture patterns, tech stacks, trade-off comparisons, cost estimations, sprint plans, and risk analysis with downloadable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
